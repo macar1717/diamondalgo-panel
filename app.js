@@ -1,6 +1,6 @@
 'use strict';
 /* ====== AYAR: Mini App için açılan AYRI Apps Script dağıtımının adresi (…/exec) ====== */
-var SUNUCU = 'BURAYA_MINIAPP_DAGITIM_ADRESI';
+var SUNUCU = 'https://script.google.com/macros/s/AKfycbzdRyNWluxS7mdhLVePfCmQp218StbFDmWW2VErcugWTuruoFFOgVwktMOAKgjsEoucSA/exec';
 var SURUM = '1.5';
 
 var tg = window.Telegram && window.Telegram.WebApp, INIT = tg ? tg.initData : '';
